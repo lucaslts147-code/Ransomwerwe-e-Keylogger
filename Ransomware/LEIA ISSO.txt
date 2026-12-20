@@ -1,3 +1,7 @@
-Seus arquivos foram criptografados!
-Envia 1 bitcoin para o endereço X e envie o comprovante!
-Depois disso, enviaremos a chave para você recuper seus dados
+MENSAGEM FICTÍCIA — EXEMPLO EDUCACIONAL
+
+Este texto representa, apenas para fins de estudo, uma mensagem que poderia ser exibida em um cenário de ransomware.
+
+Nenhum arquivo foi criptografado por esta mensagem.
+Não existe pagamento a realizar, endereço de carteira ou chave de recuperação associada.
+Consulte a documentação do laboratório para entender os riscos e as medidas de prevenção.
